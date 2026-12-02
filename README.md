@@ -10,6 +10,7 @@ Plain HTML + CSS + JavaScript. No npm, no build step. Three.js is included in `j
 - Internet (only for icons and Google Fonts; the 3D scene itself works offline)
 - Optional: Python 3 or VS Code for a local server
 
+
 ## Run it
 **Quickest:** unzip and double-click `index.html`.
 
